@@ -1,3 +1,3 @@
 Welcome to the TriangleTracker wiki!
 
-![https://www.dropbox.com/s/xtm9ckipof8h3ve/heroku_video.jpg?dl=0](https://www.dropbox.com/s/xtm9ckipof8h3ve/heroku_video.jpg?dl=0)
+![http://www.0-0x.com/wp-content/uploads/2018/05/heroku_video.jpg](Triangle Tracker Heroku Demo Video)
